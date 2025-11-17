@@ -1,0 +1,96 @@
+.cadastro-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    max-width: 700px;
+    margin: 2rem auto;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    color: #333;
+  
+    h2 {
+      color: #333;
+      margin-top: 0;
+    }
+    p {
+      margin-bottom: 1.5rem;
+      font-size: 1.1rem;
+    }
+  }
+  
+  .form-cadastro {
+    width: 100%;
+  }
+  
+  .form-cadastro fieldset {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .form-cadastro legend {
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 0 10px;
+    color: #B94A63;
+  }
+  
+  .form-grupo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+  }
+  
+  .form-grupo label {
+    margin-bottom: 5px;
+    font-weight: 500;
+  }
+  
+  .form-grupo input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+  }
+  
+  .form-linha {
+    display: flex;
+    gap: 15px;
+  }
+  
+ 
+  .btn-cadastrar {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+    background-color: #FFB347; 
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  .btn-cadastrar:hover {
+    background-color: #FFB347; 
+  }
+  
+  .btn-voltar {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #555;
+    background-color: transparent;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+  }
+  .btn-voltar:hover {
+    background-color: #f0f0f0;
+  }

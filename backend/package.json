@@ -1,0 +1,20 @@
+{
+  "name": "flor-de-lotus-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+  "start": "node app.js",
+  "dev": "nodemon app.js"
+},
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dayjs": "^1.11.19",
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "nodemon": "^3.1.10",
+    "pdfkit": "^0.17.2",
+    "qrcode": "^1.5.4"
+  }
+}
